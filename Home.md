@@ -3,7 +3,7 @@ Welcome to the kaggle-pipeline wiki!
 ## Using the Pipenv environment as a Jupyter kernel
 
 ```shell
-pipenv run ipython kernel install --user \
+poetry run ipython kernel install --user \
     --name "project-name" --display-name "Project Name" \
     --env PYTHONPATH $(pwd)
 ```
